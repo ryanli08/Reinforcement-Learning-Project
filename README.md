@@ -1,9 +1,9 @@
 # Reinforcement Learning: Behavioral Performance and Policy Convergence in Blackjack and CartPole  
-**Author:** Ryan Li | Georgia Institute of Technology — ML7641 (Reinforcement Learning Assignment)
+**Author:** Ryan Li 
 
 ---
 
-## 🧠 Overview
+## Overview
 This project investigates **tabular reinforcement learning algorithms** — **Value Iteration (VI)**, **Policy Iteration (PI)**, and **SARSA** — across two contrasting environments:  
 - **Blackjack-v1:** a fully discrete, stochastic, episodic game  
 - **CartPole-v1:** a continuous control task requiring real-time balance  
@@ -12,7 +12,7 @@ The goal is to compare convergence behavior, policy quality, and reward performa
 
 ---
 
-## ⚙️ Methods
+## Methods
 
 ### Algorithms Implemented
 | Algorithm | Type | Description |
@@ -40,7 +40,7 @@ Different ε-decay ratios (0.3, 0.5, 0.7) were tested to study exploration–exp
 
 ---
 
-## 📊 Results Summary
+## Results Summary
 
 ### 🂡 Blackjack (Discrete Environment)
 | Metric | VI | PI | SARSA |
@@ -53,11 +53,11 @@ Different ε-decay ratios (0.3, 0.5, 0.7) were tested to study exploration–exp
 - PI converged faster but took longer per iteration due to full policy evaluation.  
 - SARSA learned a near-optimal policy without a model; its fluctuations reflected inherent game randomness.  
 
-📈 *Figures:* Policy heatmaps (VI, PI, SARSA), convergence curve (ΔV per iteration), and reward trajectory.
+ *Figures:* Policy heatmaps (VI, PI, SARSA), convergence curve (ΔV per iteration), and reward trajectory.
 
 ---
 
-### 🎯 CartPole (Continuous → Discretized)
+### CartPole (Continuous → Discretized)
 #### Model-Based (VI, PI)
 | Discretization | Iterations to Converge | Avg Reward (VI) | Avg Reward (PI) |
 |----------------|------------------------|------------------|-----------------|
@@ -89,15 +89,12 @@ Higher ε-decay (slower exploration) improved performance for simpler (coarse) r
 
 ---
 
-## 🧩 Discussion
+## Conclusion
 - **VI vs PI:** Identical final policies; VI smoother, PI faster per convergence but costlier per iteration.  
 - **SARSA:** Learned competitive or superior policies via experience-based updates; performance varied by discretization.  
 - **Discretization Tradeoff:** Finer bins improved model-based accuracy but harmed SARSA efficiency.  
 - **Exploration Balance:** Slower ε decay improved long-term performance for simple state spaces.  
-
 ---
-
-## 🧠 Key Insights
 - Model-based RL excels in **small, fully-known** MDPs (e.g., Blackjack).  
 - Model-free RL (SARSA) excels in **dynamic, continuous** domains (e.g., CartPole).  
 - Over-discretization can reduce sample efficiency and stability.  
@@ -105,5 +102,4 @@ Higher ε-decay (slower exploration) improved performance for simpler (coarse) r
 
 ---
 
-## 🧾 Repository Structure
 
